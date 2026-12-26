@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APEX — Dead Frontier clan</title>
+<meta name="description" content="APEX clan standings, seasons, events and armory for Dead Frontier.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121829'/%3E%3Cpath d='M2 27 12 13l4 5 6-12 8 21z' fill='%23edf0f7'/%3E%3Cpath d='M19.6 10.8 22 6l2.6 5.2-1.6-1-1.4 1.6z' fill='%23f2c26b'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/big-shoulders-stencil-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#/" aria-label="APEX home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span><span class="brand-name">APEX</span><br><span class="brand-sub">Dead Frontier clan</span></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/">Season</a>
+      <a href="#/roster">Roster</a>
+      <a href="#/events">Events</a>
+      <a href="#/medals">Medals</a>
+      <a href="#/records">Records</a>
+      <a href="#/armory">Armory &amp; loans</a>
+      <a href="#/rules">How SP works</a>
+    </nav>
+    <div class="find">
+      <label class="sr-only" for="find">Find a member</label>
+      <input id="find" type="search" placeholder="Find a member" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="find-list">
+      <ul class="find-list" id="find-list" role="listbox"></ul>
+    </div>
+  </div>
+</header>
+<div class="hazard" aria-hidden="true"></div>
+<main id="main" tabindex="-1"><p class="loading">Loading the clan…</p></main>
+<footer class="footer" id="footer"></footer>
+<script src="app.js"></script>
+</body>
+</html>
